@@ -22,29 +22,46 @@
 <body>
 <main>
   <h1>プライバシーポリシー</h1>
-  <p class="date">卓上スタジアム（Flick Stadium AR）／ 制定日：2026年12月3日（改定：同日、テーブルゲームと「手でつまむ」操作を追記）</p>
+  <p class="date">卓上スタジアム（Flick Stadium AR）／ 制定日：2026年12月3日（改定：2026年12月4日、カードゲーム・写真で作る対戦相手・同じ机での複数台プレイを追記）</p>
   <nav><a href="#en">English</a> ・ <a href="index.html">サポート</a></nav>
 
   <div class="card">
     <span class="lang">日本語</span>
     <h2>1. 収集する情報</h2>
-    <p>本アプリ（将棋・囲碁・麻雀・サッカー・カーリング・ボッチャ・ボウリングの7種目）は、氏名・メールアドレス・位置情報・端末識別子・利用状況などの個人データを一切収集しません。開発者がデータを受け取るサーバーもありません。設定、ボウリングのベストスコア、大会のトロフィー数、無料プレイの残り回数は、お使いの端末の中にだけ保存されます。</p>
+    <p>本アプリ（サッカー・カーリング・ボッチャ・ボウリング・将棋・囲碁・麻雀・カードゲーム6種の全13種目）は、氏名・メールアドレス・位置情報・端末識別子・利用状況などの個人データを一切収集しません。開発者がデータを受け取るサーバーもありません。設定、ボウリングのベストスコア、大会のトロフィー数、無料プレイの残り回数は、お使いの端末の中にだけ保存されます。</p>
     <h2>2. カメラ</h2>
-    <p>カメラは、AR モードで机や床に盤や競技場を表示するためと、AR のテーブルゲーム（将棋・囲碁・麻雀）で「手でつまむ」操作を行うためだけに使います。</p>
+    <p>カメラは、AR モードで机や床に盤や競技場を表示するためと、AR のテーブルゲーム（将棋・囲碁・麻雀）で「手でつまむ」操作を行うためだけに使います（カードゲームを含む）。</p>
     <ul>
       <li>「手でつまむ」では、Apple の Vision フレームワークで親指と人差し指の位置を端末内で認識し、つまむ／離す動作の判定にだけ使います（設定でオフにできます）。</li>
+      <li>AR では、手や体が駒の手前に正しく映るように ARKit の人物オクルージョン（人物の切り抜き）と、対応機種では LiDAR の奥行き情報・周囲の形状を使います。いずれも端末内で表示のためだけに使います。</li>
       <li>映像・手の形や位置の情報は端末内でリアルタイムに処理してすぐに破棄し、録画・保存・送信はしません。顔や人物の識別は行いません。</li>
+      <li>立てかけモードでは、端末の傾き（モーションセンサー）を端末内で読み、盤の見え方を合わせるためだけに使います。保存・送信はしません。</li>
       <li>カメラの使用を許可しなくても、画面モードで全種目を遊べます。</li>
     </ul>
-    <h2>3. Game Center</h2>
+    <h2>3. 写真で作る対戦相手</h2>
+    <p>家族や友だちの写真で対戦相手を作れます（任意）。写真は iOS の写真ピッカーで選んだ1枚だけをアプリが受け取ります（写真ライブラリ全体へのアクセス許可は不要です）。</p>
+    <ul>
+      <li>人物の切り抜きは Apple の Vision フレームワークで端末内で行い、切り抜いた画像だけをアプリ専用の保存領域（Application Support、バックアップ対象外）に保存します。元の写真は保存しません。</li>
+      <li>写真・名前・性格などのプロフィールは端末の外に送信しません（下の「同じ机での複数台プレイ」で本人が共有を選んだ場合を除く）。</li>
+      <li>「みんなの写真から作る」では、1枚の写真の中の顔の位置を端末内で検出（だれかの識別・顔認証はしません）し、人ごとの切り抜きだけを保存します。元の写真は保存しません。</li>
+      <li>「対戦相手」画面から、プロフィールと写真をいつでも個別に、またはまとめて削除できます。</li>
+    </ul>
+    <h2>4. 同じ机での複数台プレイ（ローカルネットワーク）</h2>
+    <p>「みんなで（同じ机）」では、近くの iPhone 同士を Apple の MultipeerConnectivity で直接つなぎます（Wi‑Fi / Bluetooth）。サーバーやインターネットは使いません。</p>
+    <ul>
+      <li>やり取りするのは、表示名、席、ゲームの進行（各プレイヤーに届くのは自分の手札だけ）、AR で同じ位置に盤を出すための空間データ（ARKit のコラボレーション）です。いずれもその場のゲームのためだけに使い、終了後は保持しません。</li>
+      <li>自分の写真を他の人の画面に表示するのは、本人が「自分の写真を見せる」をオンにした場合だけです。写真はローカル通信でのみ送られ、受け取った端末は保存しません。</li>
+      <li>この機能を使わなければ通信は一切行いません。</li>
+    </ul>
+    <h2>5. Game Center</h2>
     <p>ボウリングのランキングには Apple の Game Center を使います（任意）。サインインやスコアの送信は Apple のサービスとして行われ、Apple のプライバシーポリシーに従って取り扱われます。開発者が Game Center のアカウント情報を受け取ることはありません。</p>
-    <h2>4. App 内課金</h2>
+    <h2>6. App 内課金</h2>
     <p>「全種目セット」の購入と復元は Apple の App Store（StoreKit）で処理されます。お支払い情報を開発者が受け取ることはありません。</p>
-    <h2>5. 広告・トラッキング</h2>
+    <h2>7. 広告・トラッキング</h2>
     <p>広告は表示しません。広告 SDK、解析ツール、トラッキングは使用していません。</p>
-    <h2>6. お子さまの利用</h2>
+    <h2>8. お子さまの利用</h2>
     <p>本アプリは個人データを収集しないため、お子さまも安心して利用できます。</p>
-    <h2>7. 改定とお問い合わせ</h2>
+    <h2>9. 改定とお問い合わせ</h2>
     <p>内容を変更する場合はこのページを更新します。お問い合わせは <a href="index.html">サポートページ</a> に記載の方法（App Store のデベロッパ連絡先）からお願いします。</p>
   </div>
 
@@ -53,23 +70,40 @@
     <h2>1. Information we collect</h2>
     <p>Flick Stadium AR does not collect any personal data: no name, email, location, device identifiers or usage analytics. There is no developer server that receives data. Settings, your best bowling score, tournament trophies and remaining free matches are stored only on your device.</p>
     <h2>2. Camera</h2>
-    <p>The camera is used only to show the board or field on a table or floor in AR mode, and for "Pick up with your hand" in the AR table games (Shogi, Go, Mahjong).</p>
+    <p>The camera is used only to show the board or field on a table or floor in AR mode, and for "Pick up with your hand" in the AR table and card games.</p>
     <ul>
       <li>Hand pick-up uses Apple's Vision framework on your device to find your thumb and index finger, only to detect a pinch and release (can be turned off in Settings).</li>
+      <li>In AR, ARKit people occlusion (separating people from the background) and, on supported devices, LiDAR depth and the shape of the room are used so your hand appears in front of the pieces. They are used on the device for display only.</li>
       <li>Camera frames and hand positions are processed on the device in real time and discarded immediately; nothing is recorded, saved or sent. No faces or people are identified.</li>
+      <li>In stand mode the device's tilt (motion sensors) is read on the device only to match the view of the board; it is not saved or sent.</li>
       <li>If you do not allow camera access, you can still play every game in Screen mode.</li>
     </ul>
-    <h2>3. Game Center</h2>
+    <h2>3. Opponents made from photos</h2>
+    <p>You can make opponents from photos of your family or friends (optional). The app receives only the photo you pick in the iOS photo picker; no access to your photo library is needed.</p>
+    <ul>
+      <li>The person is cut out on your device with Apple's Vision framework. Only the cut-out is saved, in the app's own storage (Application Support, excluded from backups). The original photo is not kept.</li>
+      <li>Photos and profiles never leave your device, except when you choose to share your own photo in same-table play (below).</li>
+      <li>"Make from a group photo" finds where the faces are in one photo on your device (no face recognition or identification) and keeps only each person's cut-out; the photo itself is not saved.</li>
+      <li>You can delete any profile and photo, or all of them, at any time in "Opponents".</li>
+    </ul>
+    <h2>4. Same-table play (local network)</h2>
+    <p>"Play together (same table)" connects nearby iPhones directly with Apple's MultipeerConnectivity (Wi-Fi / Bluetooth). No server and no internet are used.</p>
+    <ul>
+      <li>What is exchanged: display names, seats, the game (each player receives only their own hand), and AR spatial data (ARKit collaboration) so the board appears in the same place for everyone. It is used only for that game and not kept afterwards.</li>
+      <li>Your photo is shown to the others only if you turn on "Show my photo to the others". It travels over the local link only, and the receiving phones do not store it.</li>
+      <li>If you don't use this feature, the app makes no network connections at all.</li>
+    </ul>
+    <h2>5. Game Center</h2>
     <p>The bowling leaderboard uses Apple's Game Center (optional). Sign-in and score submission are handled by Apple under Apple's privacy policy. The developer does not receive your Game Center account information.</p>
-    <h2>4. In-app purchase</h2>
-    <p>Purchasing and restoring the "All Sports Pack" is handled by Apple's App Store (StoreKit). The developer never receives your payment information.</p>
-    <h2>5. Ads and tracking</h2>
+    <h2>6. In-app purchase</h2>
+    <p>Purchasing and restoring the "All Games Pack" is handled by Apple's App Store (StoreKit). The developer never receives your payment information.</p>
+    <h2>7. Ads and tracking</h2>
     <p>The app shows no ads and contains no advertising SDKs, analytics or tracking.</p>
-    <h2>6. Children</h2>
+    <h2>8. Children</h2>
     <p>Because no personal data is collected, the app is suitable for children.</p>
-    <h2>7. Changes and contact</h2>
+    <h2>9. Changes and contact</h2>
     <p>If this policy changes, this page will be updated. To contact us, please use the method described on the <a href="index.html">support page</a> (the developer contact on the App Store).</p>
-    <p class="date">Effective: December 3, 2026</p>
+    <p class="date">Effective: December 3, 2026 (updated December 4, 2026: card games, opponents from photos, same-table play)</p>
   </div>
 </main>
 </body>
